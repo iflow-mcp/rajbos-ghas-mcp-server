@@ -1,5 +1,5 @@
 {
-  "name": "@rajbos/ghas-mcp-server",
+  "name": "@iflow-mcp/rajbos_ghas-mcp-server",
   "version": "0.0.4",
   "description": "GitHub Advanced Security MCP server",
   "license": "MIT",
